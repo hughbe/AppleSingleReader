@@ -1,8 +1,9 @@
-using System.Buffers;
 using System.Buffers.Binary;
-using System.Text;
+using System.Buffers;
 using System.Text.Unicode;
+using System.Text;
 using AppleSingleReader.Utilities;
+using MacOSRoman;
 
 namespace AppleSingleReader;
 

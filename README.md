@@ -16,7 +16,7 @@ volumes and in zip archives.
 - Lists every entry, including IDs Apple does not define, and reads any of them
 - Reads the forks on demand, as byte arrays or by copying them to a stream
 - Tells AppleSingle and AppleDouble from other data without throwing
-- No dependencies beyond .NET
+- Decodes Mac OS Roman with [MacOSRoman](https://github.com/hughbe/MacOSRoman), its only dependency
 
 ## Installation
 
