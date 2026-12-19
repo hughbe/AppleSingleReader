@@ -177,7 +177,7 @@ is built in the tests.
 
 ## Requirements
 
-- .NET 9.0 or later
+- .NET 10.0 or later
 
 ## License
 
