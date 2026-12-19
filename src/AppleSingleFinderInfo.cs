@@ -1,5 +1,5 @@
 using System.Buffers.Binary;
-using AppleSingleReader.Utilities;
+using MacTypes;
 
 namespace AppleSingleReader;
 
@@ -20,12 +20,12 @@ public readonly struct AppleSingleFinderInfo
     /// <summary>
     /// Gets the file type, such as <c>TEXT</c>.
     /// </summary>
-    public String4 FileType { get; }
+    public FourCharCode FileType { get; }
 
     /// <summary>
     /// Gets the file's creator, such as <c>ttxt</c>.
     /// </summary>
-    public String4 Creator { get; }
+    public FourCharCode Creator { get; }
 
     /// <summary>
     /// Gets the Finder flags.
@@ -64,8 +64,8 @@ public readonly struct AppleSingleFinderInfo
             throw new ArgumentException($"Data must be at least {Size} bytes in length.", nameof(data));
         }
 
-        FileType = new String4(data[..4]);
-        Creator = new String4(data.Slice(4, 4));
+        FileType = new FourCharCode(data);
+        Creator = new FourCharCode(data[4..]);
         FinderFlags = (FinderFlags)BinaryPrimitives.ReadUInt16BigEndian(data[8..]);
         VerticalPosition = BinaryPrimitives.ReadInt16BigEndian(data[10..]);
         HorizontalPosition = BinaryPrimitives.ReadInt16BigEndian(data[12..]);
