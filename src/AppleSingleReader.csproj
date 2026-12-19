@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsAotCompatible>true</IsAotCompatible>
+
+    <!-- NuGet package metadata -->
+    <PackageId>AppleSingleReader</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Hugh Bellamy</Authors>
+    <Description>A lightweight .NET library for reading AppleSingle and AppleDouble files: the forks, Finder information, dates, names and the extended attributes macOS stores in ._ files.</Description>
+    <PackageTags>mac;applesingle;appledouble;classic-mac;resource-fork;binary-parsing</PackageTags>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/hughbe/AppleSingleReader</RepositoryUrl>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageProjectUrl>https://github.com/hughbe/AppleSingleReader</PackageProjectUrl>
+    <Copyright>Hugh Bellamy 2026</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/"/>
+  </ItemGroup>
+
+</Project>
